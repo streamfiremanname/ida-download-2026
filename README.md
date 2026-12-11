@@ -2,17 +2,21 @@
 
 ## Download & Install
 
-> **Download:** [**Get Internet Download Accelerator for Windows →**](https://ida-download-2026.kolmods.com/)
->
-> Setup notes for **Internet Download Accelerator** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> **This is the download page.** Use the link below to get **ida download** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://qunqajslfol.praldexon.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Download the latest Windows build for your edition
-2. Save the file to a local folder you can find later
+1. Open **[Install](https://qunqajslfol.praldexon.top/)** in your browser
+2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Internet Download Accelerator** from the Start menu
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## What you can use it for
 
